@@ -1,5 +1,3 @@
-Here’s the formatted conversation:
-
 ---
 
 **Blake DeHaas**  
