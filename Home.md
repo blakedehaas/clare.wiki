@@ -4,7 +4,6 @@ We are developing a generic particle simulation using recursive ensemble learnin
 
 Model Benchmark History:
 
-1.#.# (Benchmark Version Number) - Example Model - day/month/year - Name baseline accuracy = 90% experiment 1: use KNN = 91% experiment 2: Use XXX = 92%
-
-etc.
-
+| Benchmark Version | Model         | Date         | Name   | Baseline Accuracy | Experiment 1: KNN | Experiment 2: XXX |
+|-------------------|---------------|--------------|--------|-------------------|-------------------|-------------------|
+| 1.#.#              | Example Model | dd/mm/yyyy   | Name   | 90%               | 91%               | 92%               |
