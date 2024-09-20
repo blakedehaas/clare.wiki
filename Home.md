@@ -6,6 +6,7 @@ Accuracy is computed across the `test.tsv`
 
 Model Benchmark History:
 
-| Model         | Description | Accuracy | 
+| Model         | Description | Accuracy within 1000ms abs deviation | 
 |-------------------|---------------|-------------------------|
 | Physics-based  | Naomi M's physics-based model|           |
+| gaussian_1  | 2 Layer FF network with gaussian output nodes |      45.26%     |
