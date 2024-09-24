@@ -12,4 +12,5 @@ Model Benchmark History:
 | gaussian_1  | 2 Layer FF network with gaussian output nodes |      23.46%     |
 | ff_1  | 2 Layer FF network with single output node |     75.43%      |
 | ff_2  | 6 Layer FF network with single output node, dropout, layernorm |      84.9%     |
+| tf_1  | 4 layer transformer encoder followed by 3 layer FF network |      1.36%     |
 
