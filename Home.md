@@ -10,6 +10,6 @@ Model Benchmark History:
 |-------------------|---------------|-------------------------|
 | Physics-based  | Naomi M's physics-based model|           |
 | gaussian_1  | 2 Layer FF network with gaussian output nodes |      -     |
-| ff_1  | 2 Layer FF network with single output node |     75.43      |
+| ff_1  | 2 Layer FF network with single output node |     75.43%      |
 | ff_2  | 6 Layer FF network with single output node, dropout, layernorm |      84.9%     |
 
