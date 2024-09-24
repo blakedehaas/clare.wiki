@@ -9,5 +9,7 @@ Model Benchmark History:
 | Model         | Description | Accuracy within 1000ms abs deviation | 
 |-------------------|---------------|-------------------------|
 | Physics-based  | Naomi M's physics-based model|           |
-| gaussian_1  | 2 Layer FF network with gaussian output nodes |      45.26%     |
-| ff_1  | 2 Layer FF network with single output node |      92.32%     |
+| gaussian_1  | 2 Layer FF network with gaussian output nodes |      -     |
+| ff_1  | 2 Layer FF network with single output node |     -      |
+| ff_2  | 6 Layer FF network with single output node, dropout, layernorm |      84.9%     |
+
