@@ -14,3 +14,5 @@ Model Benchmark History:
 | ff_2  | 6 Layer FF network with single output node, dropout, layernorm |      84.9%     |
 | tf_1  | 4 layer transformer encoder followed by 3 layer FF network |      1.36%     |
 
+https://docs.google.com/spreadsheets/d/1niMtHCGGtTrGJFD1Y50ufvw7mjoCEtKU82tLJ9MBimw/edit?gid=0#gid=0
+
